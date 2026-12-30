@@ -24,11 +24,25 @@
             android:layout_height="52dp" android:layout_marginTop="12dp" android:padding="12dp"
             android:background="@drawable/input_background" android:hint="Confirm password"
             android:inputType="textPassword"/>
-<Button android:id="@+id/btnRegister" android:layout_width="match_parent"
-            android:layout_height="52dp" android:layout_marginTop="14dp" android:text="Register"
-            android:textColor="#FFFFFF" android:background="@drawable/primary_button" android:textAllCaps="false"/>
-<Button android:id="@+id/btnBackLogin" android:layout_width="match_parent"
-            android:layout_height="52dp" android:layout_marginTop="14dp" android:text="Back to Login"
-            android:textColor="#FFFFFF" android:background="@drawable/primary_button" android:textAllCaps="false"/>
+
+        <Button
+            android:id="@+id/btnRegister"
+            android:layout_width="371dp"
+            android:layout_height="52dp"
+            android:layout_marginTop="14dp"
+            android:background="@drawable/primary_button"
+            android:text="Register"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF" />
+
+        <Button
+            android:id="@+id/btnBackLogin"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="14dp"
+            android:background="@drawable/primary_button"
+            android:text="Back to Login"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF" />
 
     </LinearLayout></ScrollView>

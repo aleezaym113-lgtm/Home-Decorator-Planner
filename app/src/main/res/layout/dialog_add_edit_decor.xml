@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:id="@+id/tvDialogTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Add New Decor Item"
+        android:textColor="#173C8C"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/etItemTitle"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/input_background"
+        android:hint="Item Name (e.g. Velvet Sofa)"
+        android:inputType="textCapWords"
+        android:paddingHorizontal="12dp" />
+
+    <EditText
+        android:id="@+id/etItemCategory"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/input_background"
+        android:hint="Category (e.g. Living Room, Bedroom)"
+        android:inputType="textCapWords"
+        android:paddingHorizontal="12dp" />
+
+    <EditText
+        android:id="@+id/etItemPrice"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/input_background"
+        android:hint="Price ($)"
+        android:inputType="numberDecimal"
+        android:paddingHorizontal="12dp" />
+
+    <EditText
+        android:id="@+id/etItemDescription"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/input_background"
+        android:gravity="top|start"
+        android:hint="Description / Notes"
+        android:inputType="textMultiLine"
+        android:padding="12dp" />
+
+    <CheckBox
+        android:id="@+id/cbIsFavorite"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Mark as Favorite ❤️"
+        android:textColor="#173C8C" />
+</LinearLayout>

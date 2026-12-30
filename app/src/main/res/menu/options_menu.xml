@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_add"
+        android:icon="@android:drawable/ic_menu_add"
+        android:title="Add Decor Item"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/action_sort_title"
+        android:title="Sort by Name"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_sort_price"
+        android:title="Sort by Price"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_filter_all"
+        android:title="Show All Items"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_filter_fav"
+        android:title="Show Favorites Only"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_refresh"
+        android:title="Reset Sample Data"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_profile"
+        android:title="My Profile"
+        app:showAsAction="never" />
+</menu>
